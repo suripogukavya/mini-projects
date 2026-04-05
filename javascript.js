@@ -1,0 +1,20 @@
+const box=document.querySelector("#box")
+document.getElementById("highlight").onclick=function()
+{
+  box.classList.toggle("highlight");
+};
+document.querySelector("#rounded").onclick=function()
+{
+  box.classList.toggle("rounded");
+};
+document.getElementById("shadow").onclick=function()
+{
+  box.classList.add("shadow");
+};
+document.getElementById("reset").onclick=function()
+{
+  box.classList.remove("reset");
+  box.classList.remove("shadow");
+  box.classList.remove("rounded");
+  box.classList.remove("highlight");
+}
